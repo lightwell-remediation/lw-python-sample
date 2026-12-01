@@ -252,7 +252,7 @@ Install the CycloneDX BOM generator for Python (`cyclonedx-bom` provides the
 `cyclonedx-py` command-line tool):
 
 ```bash
-PIP_CONFIG_FILE=pip.conf pip install cyclonedx-bom
+pip install cyclonedx-bom
 ```
 
 > The `cyclonedx-bom` package is installed from the public PyPI fallback when it is not
