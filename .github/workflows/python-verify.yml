@@ -1,0 +1,80 @@
+name: 🏗️ Python Build & Verification
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "src/**"
+      - "tests/**"
+      - "pip.conf"
+      - "pyproject.toml"
+      - "requirements.txt"
+      - "requirements-dev.txt"
+      - ".github/workflows/ci.yml"
+  pull_request:
+    branches:
+      - main
+    paths:
+      - "src/**"
+      - "tests/**"
+      - "pip.conf"
+      - "pyproject.toml"
+      - "requirements.txt"
+      - "requirements-dev.txt"
+      - ".github/workflows/ci.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build-and-test:
+    name: Build, lint, and test
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version-file: .python-version
+          cache: pip
+          cache-dependency-path: |
+            requirements.txt
+            requirements-dev.txt
+
+      - name: Configure Lightwell Network authentication
+        env:
+          LW_USERNAME: ${{ secrets.LW_USERNAME }}
+          LW_PASSWORD: ${{ secrets.LW_PASSWORD }}
+        run: |
+          if [ -z "${LW_USERNAME}" ] || [ -z "${LW_PASSWORD}" ]; then
+            echo "Set repository secrets LW_USERNAME and LW_PASSWORD." >&2
+            exit 1
+          fi
+          umask 077
+          printf "machine packages.redhat.com\nlogin %s\npassword %s\n" \
+            "${LW_USERNAME}" "${LW_PASSWORD}" > "${HOME}/.netrc"
+
+      - name: Create virtual environment and install
+        run: |
+          python -m venv .venv
+          source .venv/bin/activate
+          export PIP_CONFIG_FILE="$(pwd)/pip.conf"
+          cp pip.conf .venv/pip.conf
+          pip install -r requirements.txt -e .
+          pip install -r requirements-dev.txt
+          pip config list
+
+      - name: Lint with Ruff
+        run: |
+          source .venv/bin/activate
+          ruff check src tests
+          ruff format --check src tests
+
+      - name: Run unit tests
+        run: |
+          source .venv/bin/activate
+          pytest -v
