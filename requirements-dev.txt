@@ -1,0 +1,11 @@
+# Development and test dependencies
+#
+# Indexes live in pip.conf (Validated + Remediated + PyPI fallback).
+# Authenticate with ~/.netrc, then:
+#   export PIP_CONFIG_FILE="$(pwd)/pip.conf"
+#   pip install -r requirements-dev.txt
+#
+pytest>=8.0.0,<10.0.0
+httpx>=0.27.0,<1.0.0
+ruff>=0.8.0,<1.0.0
+pylint==4.0.8

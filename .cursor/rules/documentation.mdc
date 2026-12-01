@@ -1,0 +1,15 @@
+---
+description: Documentation conventions for Markdown files
+globs: **/*.md
+alwaysApply: false
+---
+
+# Documentation standards
+
+- Use ATX headings; one `#` title per file.
+- Every heading starts with an emoji.
+- Files under `docs/` use UPPERCASE names (e.g. `API.md`).
+- Maximum line length: 120 characters.
+- Present tense for descriptions; imperative for instructions.
+- Define acronyms on first use in each document.
+- Use fenced code blocks with language tags.

@@ -1,0 +1,102 @@
+# Lightwell Python POC — LLM context index
+
+> Compact, machine-readable project summary for language models and coding agents.
+
+## Identity
+
+- name: lw-python-poc
+- description: Simple Python 3.12 REST API exposing a Greetings endpoint
+- default_greeting: Hello World!
+
+## Technology stack
+
+- python: 3.12
+- virtual_env: required (venv)
+- dependencies_file: requirements.txt
+- dev_dependencies_file: requirements-dev.txt
+- pypi_index: https://packages.redhat.com/lightwell/python/validated/simple
+- pypi_predisclosure_index: https://packages.redhat.com/lightwell/python/predisclosure/simple
+- pypi_remediated_index: https://packages.redhat.com/lightwell/python/remediated/simple
+- pypi_fallback_index: https://pypi.org/simple/
+- pypi_index_config: pip.conf
+- pypi_index_strategy: Lightwell Validated (index-url) + Remediated extra-index-url + PyPI fallback
+- pypi_index_auth_required: true
+- pypi_auth: ~/.netrc machine packages.redhat.com (service account)
+- pypi_index_env_var: PIP_CONFIG_FILE (point at repo pip.conf, or copy to .venv/pip.conf)
+
+## Planned runtime dependencies (requirements.txt)
+
+- fastapi: REST framework
+- uvicorn: ASGI server
+- jwcrypto: Crypto util
+
+## Planned dev dependencies (requirements-dev.txt)
+
+- pytest: unit test runner
+- httpx: HTTP client for API tests
+
+## Code layout
+
+```
+src/lw_python_poc/
+  __init__.py          # package metadata
+  main.py              # application entry point (not implemented)
+  api/
+    __init__.py
+    greetings.py       # REST route (not implemented)
+  services/
+    __init__.py
+    greetings.py       # greeting message logic (not implemented)
+tests/
+  __init__.py
+  test_greetings.py    # unit tests (not implemented)
+```
+
+## API contract (planned)
+
+- method: GET
+- path: /greetings
+- query_param: name (optional, string)
+- response_200: JSON object with greeting message
+- response_without_name: "Hello World!"
+- response_with_name: "Hello, {name}!"
+
+## Conventions
+
+- max_line_length: 120
+- public_methods: require docstring comments
+- documentation_format: Markdown (.md)
+- docs_directory: docs/
+- docs_filenames: UPPERCASE (e.g. API.md, CONVENTIONS.md)
+- markdown_headings: ATX style (#, ##, ###), one # title per file, emoji prefix required
+- code_blocks: fenced with language tags (bash, python, json)
+- prose_tense: present for descriptions, imperative for instructions
+- acronyms: define on first use per document
+- avoid: time-sensitive wording unless dated
+
+## Documentation files
+
+- README.md
+- AGENTS.md
+- docs/ARCHITECTURE.md
+- docs/API.md
+- docs/CONVENTIONS.md
+- docs/DEVELOPMENT.md
+
+## Build and run (planned)
+
+1. python3.12 -m venv .venv
+2. source .venv/bin/activate
+3. Configure ~/.netrc for packages.redhat.com (Lightwell service account)
+4. export PIP_CONFIG_FILE="$(pwd)/pip.conf"  (or cp pip.conf .venv/pip.conf)
+5. pip install -r requirements.txt
+6. pip install -r requirements-dev.txt
+7. pytest
+8. uvicorn lw_python_poc.main:app --reload
+
+## Agent instructions
+
+- Read AGENTS.md and docs/CONVENTIONS.md before making changes.
+- Implement services before API routes; add tests for every public method.
+- Do not add database or external API integrations without explicit request.
+- Status: implemented — Greetings API with service, route, and unit tests.

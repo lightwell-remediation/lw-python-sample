@@ -1,0 +1,10 @@
+# Runtime dependencies for lw-python-poc
+#
+# Indexes live in pip.conf (Validated + Remediated + PyPI fallback).
+# Authenticate with ~/.netrc, then:
+#   export PIP_CONFIG_FILE="$(pwd)/pip.conf"
+#   pip install -r requirements.txt
+#
+fastapi==0.141.0
+uvicorn
+jwcrypto==1.0

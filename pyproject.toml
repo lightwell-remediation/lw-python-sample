@@ -1,0 +1,23 @@
+[project]
+name = "lw-python-poc"
+version = "0.1.0"
+description = "Simple REST API exposing a Greetings endpoint"
+readme = "README.md"
+requires-python = ">=3.12,<3.15"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "D"]
+ignore = ["D100", "D104"]
+
+[tool.ruff.format]
+line-ending = "lf"
+quote-style = "double"

@@ -1,0 +1,16 @@
+---
+description: Python coding standards for lw-python-poc
+globs: **/*.py
+alwaysApply: false
+---
+
+# Python standards
+
+- Target Python 3.12; use a `.venv` virtual environment.
+- Maximum line length: 120 characters.
+- Add docstrings to every public function, method, and class.
+- Keep business logic in `src/lw_python_poc/services/`; HTTP code in `api/`.
+- Install deps after `~/.netrc` is configured. Use
+  `PIP_CONFIG_FILE="$(pwd)/pip.conf" pip install -r requirements.txt`.
+- Add unit tests in `tests/` for every new public method.
+- Do not add database or external API integrations unless requested.
