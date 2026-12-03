@@ -7,7 +7,7 @@ name = "lw-python-poc"
 version = "0.1.0"
 description = "Simple REST API exposing a Greetings endpoint"
 readme = "README.md"
-requires-python = ">=3.12,<3.15"
+requires-python = ">=3.15,<3.16"
 
 [tool.setuptools.packages.find]
 where = ["src"]
