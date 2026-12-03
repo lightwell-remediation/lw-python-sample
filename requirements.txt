@@ -5,6 +5,6 @@
 #   export PIP_CONFIG_FILE="$(pwd)/pip.conf"
 #   pip install -r requirements.txt
 #
-fastapi==0.141.0
+fastapi==0.165.0
 uvicorn
 jwcrypto==1.0
