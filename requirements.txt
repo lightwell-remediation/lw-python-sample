@@ -7,4 +7,4 @@
 #
 fastapi==0.141.0
 uvicorn
-jwcrypto==1.0
+jwcrypto==1.5.7
