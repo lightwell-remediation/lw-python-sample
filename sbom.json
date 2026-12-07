@@ -2,10 +2,10 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.6",
-  "serialNumber": "urn:uuid:1f7b8702-3e35-4c12-acf7-37acbf56590c",
+  "serialNumber": "urn:uuid:599b50b4-b316-4ecb-b131-acb874581e10",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-01T15:21:23Z",
+    "timestamp": "2026-12-07T16:48:59Z",
     "tools": {
       "components": [
         {
@@ -958,18 +958,18 @@
       ]
     },
     {
-      "bom-ref": "pkg:pypi/cryptography@50.0.2?package-id=14e58eada3b65641",
+      "bom-ref": "pkg:pypi/cryptography@51.0.1?package-id=2a34efc30b0f57d1",
       "type": "library",
       "author": "The Python Cryptographic Authority and individual contributors <cryptography-dev@python.org>",
       "name": "cryptography",
-      "version": "50.0.2",
+      "version": "51.0.1",
       "licenses": [
         {
           "expression": "Apache-2.0 OR BSD-3-Clause"
         }
       ],
-      "cpe": "cpe:2.3:a:cryptography.io:cryptography:50.0.2:*:*:*:*:python:*:*",
-      "purl": "pkg:pypi/cryptography@50.0.2",
+      "cpe": "cpe:2.3:a:cryptography.io:cryptography:51.0.1:*:*:*:*:python:*:*",
+      "purl": "pkg:pypi/cryptography@51.0.1",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -989,15 +989,15 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:cryptography.io:cryptography:50.0.2:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:cryptography.io:cryptography:51.0.1:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
-          "value": "/lib/python3.12/site-packages/cryptography-50.0.2.dist-info/METADATA"
+          "value": "/lib/python3.12/site-packages/cryptography-51.0.1.dist-info/METADATA"
         },
         {
           "name": "syft:location:1:path",
-          "value": "/lib/python3.12/site-packages/cryptography-50.0.2.dist-info/RECORD"
+          "value": "/lib/python3.12/site-packages/cryptography-51.0.1.dist-info/RECORD"
         }
       ]
     },
@@ -1136,11 +1136,11 @@
       ]
     },
     {
-      "bom-ref": "pkg:pypi/fastapi@0.141.0?package-id=15a46bee395ca9c0",
+      "bom-ref": "pkg:pypi/fastapi@0.165.2?package-id=2eac3fe8c0b73c0b",
       "type": "library",
-      "author": "=?utf-8?q?Sebasti=C3=A1n_Ram=C3=ADrez?= <tiangolo@gmail.com>",
+      "author": "Sebastián Ramírez <tiangolo@gmail.com>",
       "name": "fastapi",
-      "version": "0.141.0",
+      "version": "0.165.2",
       "licenses": [
         {
           "license": {
@@ -1148,8 +1148,8 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:python-fastapi:python-fastapi:0.141.0:*:*:*:*:*:*:*",
-      "purl": "pkg:pypi/fastapi@0.141.0",
+      "cpe": "cpe:2.3:a:python-fastapi:python-fastapi:0.165.2:*:*:*:*:*:*:*",
+      "purl": "pkg:pypi/fastapi@0.165.2",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -1169,55 +1169,55 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:python-fastapi:python_fastapi:0.141.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:python-fastapi:python_fastapi:0.165.2:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:python_fastapi:python-fastapi:0.141.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:python_fastapi:python-fastapi:0.165.2:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:python_fastapi:python_fastapi:0.141.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:python_fastapi:python_fastapi:0.165.2:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:fastapi:python-fastapi:0.141.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:fastapi:python-fastapi:0.165.2:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:fastapi:python_fastapi:0.141.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:fastapi:python_fastapi:0.165.2:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:python-fastapi:fastapi:0.141.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:python-fastapi:fastapi:0.165.2:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:python_fastapi:fastapi:0.141.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:python_fastapi:fastapi:0.165.2:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:python:python-fastapi:0.141.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:python:python-fastapi:0.165.2:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:python:python_fastapi:0.141.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:python:python_fastapi:0.165.2:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:fastapi:fastapi:0.141.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:fastapi:fastapi:0.165.2:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:python:fastapi:0.141.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:python:fastapi:0.165.2:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
-          "value": "/lib/python3.12/site-packages/fastapi-0.141.0.dist-info/METADATA"
+          "value": "/lib/python3.12/site-packages/fastapi-0.165.2.dist-info/METADATA"
         },
         {
           "name": "syft:location:1:path",
-          "value": "/lib/python3.12/site-packages/fastapi-0.141.0.dist-info/RECORD"
+          "value": "/lib/python3.12/site-packages/fastapi-0.165.2.dist-info/RECORD"
         }
       ]
     },
@@ -1384,11 +1384,11 @@
       ]
     },
     {
-      "bom-ref": "pkg:pypi/idna@3.20?package-id=9243d7f8efba4a1e",
+      "bom-ref": "pkg:pypi/idna@3.21?package-id=a2b35c8944f804f3",
       "type": "library",
       "author": "Kim Davies <kim+pypi@gumleaf.org>",
       "name": "idna",
-      "version": "3.20",
+      "version": "3.21",
       "licenses": [
         {
           "license": {
@@ -1396,8 +1396,8 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:kjd:internationalized_domain_names_in_applications:3.20:*:*:*:*:python:*:*",
-      "purl": "pkg:pypi/idna@3.20",
+      "cpe": "cpe:2.3:a:kjd:internationalized_domain_names_in_applications:3.21:*:*:*:*:python:*:*",
+      "purl": "pkg:pypi/idna@3.21",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -1417,11 +1417,11 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/lib/python3.12/site-packages/idna-3.20.dist-info/METADATA"
+          "value": "/lib/python3.12/site-packages/idna-3.21.dist-info/METADATA"
         },
         {
           "name": "syft:location:1:path",
-          "value": "/lib/python3.12/site-packages/idna-3.20.dist-info/RECORD"
+          "value": "/lib/python3.12/site-packages/idna-3.21.dist-info/RECORD"
         }
       ]
     },
@@ -1703,6 +1703,236 @@
         {
           "name": "syft:location:3:path",
           "value": "/lib/python3.12/site-packages/lw_python_poc-0.1.0.dist-info/top_level.txt"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:pypi/opentelemetry-api@1.46.1?package-id=fbd095c54148c997",
+      "type": "library",
+      "author": "OpenTelemetry Authors <cncf-opentelemetry-contributors@lists.cncf.io>",
+      "name": "opentelemetry-api",
+      "version": "1.46.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "cpe": "cpe:2.3:a:opentelemetry_authors_\\<cncf_opentelemetry_contributors_project:python-opentelemetry-api:1.46.1:*:*:*:*:*:*:*",
+      "purl": "pkg:pypi/opentelemetry-api@1.46.1",
+      "properties": [
+        {
+          "name": "syft:package:foundBy",
+          "value": "python-installed-package-cataloger"
+        },
+        {
+          "name": "syft:package:language",
+          "value": "python"
+        },
+        {
+          "name": "syft:package:type",
+          "value": "python"
+        },
+        {
+          "name": "syft:package:metadataType",
+          "value": "python-package"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:opentelemetry_authors_\\<cncf_opentelemetry_contributors_project:python_opentelemetry_api:1.46.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:opentelemetry_authors_\\<cncf_opentelemetry_contributorsproject:python-opentelemetry-api:1.46.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:opentelemetry_authors_\\<cncf_opentelemetry_contributorsproject:python_opentelemetry_api:1.46.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:opentelemetry_authors_\\<cncf_opentelemetry_contributors_project:opentelemetry-api:1.46.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:opentelemetry_authors_\\<cncf_opentelemetry_contributors_project:opentelemetry_api:1.46.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:opentelemetry-authors-\\<cncf-opentelemetry-contributors:python-opentelemetry-api:1.46.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:opentelemetry-authors-\\<cncf-opentelemetry-contributors:python_opentelemetry_api:1.46.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:opentelemetry_authors_\\<cncf_opentelemetry_contributors:python-opentelemetry-api:1.46.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:opentelemetry_authors_\\<cncf_opentelemetry_contributors:python_opentelemetry_api:1.46.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:opentelemetry_authors_\\<cncf_opentelemetry_contributorsproject:opentelemetry-api:1.46.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:opentelemetry_authors_\\<cncf_opentelemetry_contributorsproject:opentelemetry_api:1.46.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:opentelemetry-authors-\\<cncf-opentelemetry-contributors:opentelemetry-api:1.46.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:opentelemetry-authors-\\<cncf-opentelemetry-contributors:opentelemetry_api:1.46.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:opentelemetry_authors_\\<cncf_opentelemetry_contributors:opentelemetry-api:1.46.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:opentelemetry_authors_\\<cncf_opentelemetry_contributors:opentelemetry_api:1.46.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-opentelemetry-api:python-opentelemetry-api:1.46.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-opentelemetry-api:python_opentelemetry_api:1.46.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_opentelemetry_api:python-opentelemetry-api:1.46.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_opentelemetry_api:python_opentelemetry_api:1.46.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-opentelemetry:python-opentelemetry-api:1.46.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-opentelemetry:python_opentelemetry_api:1.46.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_opentelemetry:python-opentelemetry-api:1.46.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_opentelemetry:python_opentelemetry_api:1.46.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:opentelemetry-api:python-opentelemetry-api:1.46.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:opentelemetry-api:python_opentelemetry_api:1.46.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:opentelemetry_api:python-opentelemetry-api:1.46.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:opentelemetry_api:python_opentelemetry_api:1.46.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-opentelemetry-api:opentelemetry-api:1.46.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-opentelemetry-api:opentelemetry_api:1.46.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_opentelemetry_api:opentelemetry-api:1.46.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_opentelemetry_api:opentelemetry_api:1.46.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:opentelemetry:python-opentelemetry-api:1.46.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:opentelemetry:python_opentelemetry_api:1.46.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-opentelemetry:opentelemetry-api:1.46.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python-opentelemetry:opentelemetry_api:1.46.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_opentelemetry:opentelemetry-api:1.46.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python_opentelemetry:opentelemetry_api:1.46.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:opentelemetry-api:opentelemetry-api:1.46.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:opentelemetry-api:opentelemetry_api:1.46.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:opentelemetry_api:opentelemetry-api:1.46.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:opentelemetry_api:opentelemetry_api:1.46.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:opentelemetry:opentelemetry-api:1.46.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:opentelemetry:opentelemetry_api:1.46.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python:python-opentelemetry-api:1.46.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python:python_opentelemetry_api:1.46.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python:opentelemetry-api:1.46.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:python:opentelemetry_api:1.46.1:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:location:0:path",
+          "value": "/lib/python3.12/site-packages/opentelemetry_api-1.46.1.dist-info/METADATA"
+        },
+        {
+          "name": "syft:location:1:path",
+          "value": "/lib/python3.12/site-packages/opentelemetry_api-1.46.1.dist-info/RECORD"
         }
       ]
     },
@@ -3159,11 +3389,11 @@
       ]
     },
     {
-      "bom-ref": "pkg:pypi/uvicorn@0.55.0?package-id=ea9e2f66fe6adb8c",
+      "bom-ref": "pkg:pypi/uvicorn@0.56.0?package-id=d50e514e6d2fa835",
       "type": "library",
       "author": "Tom Christie <tom@tomchristie.com>",
       "name": "uvicorn",
-      "version": "0.55.0",
+      "version": "0.56.0",
       "licenses": [
         {
           "license": {
@@ -3171,8 +3401,8 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:tom_christie_\\<tom_project:python-uvicorn:0.55.0:*:*:*:*:*:*:*",
-      "purl": "pkg:pypi/uvicorn@0.55.0",
+      "cpe": "cpe:2.3:a:tom_christie_\\<tom_project:python-uvicorn:0.56.0:*:*:*:*:*:*:*",
+      "purl": "pkg:pypi/uvicorn@0.56.0",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -3192,103 +3422,103 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:tom_christie_\\<tom_project:python_uvicorn:0.55.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:tom_christie_\\<tom_project:python_uvicorn:0.56.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:tom_christie_\\<tomproject:python-uvicorn:0.55.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:tom_christie_\\<tomproject:python-uvicorn:0.56.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:tom_christie_\\<tomproject:python_uvicorn:0.55.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:tom_christie_\\<tomproject:python_uvicorn:0.56.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:tom_christie_\\<tom_project:uvicorn:0.55.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:tom_christie_\\<tom_project:uvicorn:0.56.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:tom-christie-\\<tom:python-uvicorn:0.55.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:tom-christie-\\<tom:python-uvicorn:0.56.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:tom-christie-\\<tom:python_uvicorn:0.55.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:tom-christie-\\<tom:python_uvicorn:0.56.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:tom_christie_\\<tom:python-uvicorn:0.55.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:tom_christie_\\<tom:python-uvicorn:0.56.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:tom_christie_\\<tom:python_uvicorn:0.55.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:tom_christie_\\<tom:python_uvicorn:0.56.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:tom_christie_\\<tomproject:uvicorn:0.55.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:tom_christie_\\<tomproject:uvicorn:0.56.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:python-uvicorn:python-uvicorn:0.55.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:python-uvicorn:python-uvicorn:0.56.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:python-uvicorn:python_uvicorn:0.55.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:python-uvicorn:python_uvicorn:0.56.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:python_uvicorn:python-uvicorn:0.55.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:python_uvicorn:python-uvicorn:0.56.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:python_uvicorn:python_uvicorn:0.55.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:python_uvicorn:python_uvicorn:0.56.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:tom-christie-\\<tom:uvicorn:0.55.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:tom-christie-\\<tom:uvicorn:0.56.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:tom_christie_\\<tom:uvicorn:0.55.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:tom_christie_\\<tom:uvicorn:0.56.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:python-uvicorn:uvicorn:0.55.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:python-uvicorn:uvicorn:0.56.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:python_uvicorn:uvicorn:0.55.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:python_uvicorn:uvicorn:0.56.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:uvicorn:python-uvicorn:0.55.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:uvicorn:python-uvicorn:0.56.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:uvicorn:python_uvicorn:0.55.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:uvicorn:python_uvicorn:0.56.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:python:python-uvicorn:0.55.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:python:python-uvicorn:0.56.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:python:python_uvicorn:0.55.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:python:python_uvicorn:0.56.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:uvicorn:uvicorn:0.55.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:uvicorn:uvicorn:0.56.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:python:uvicorn:0.55.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:python:uvicorn:0.56.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
-          "value": "/lib/python3.12/site-packages/uvicorn-0.55.0.dist-info/METADATA"
+          "value": "/lib/python3.12/site-packages/uvicorn-0.56.0.dist-info/METADATA"
         },
         {
           "name": "syft:location:1:path",
-          "value": "/lib/python3.12/site-packages/uvicorn-0.55.0.dist-info/RECORD"
+          "value": "/lib/python3.12/site-packages/uvicorn-0.56.0.dist-info/RECORD"
         }
       ]
     },
@@ -3641,32 +3871,32 @@
       ]
     },
     {
-      "bom-ref": "f9f66a20798d0949",
+      "bom-ref": "991778236ace2319",
       "type": "file",
-      "name": "/lib/python3.12/site-packages/cryptography-50.0.2.dist-info/METADATA",
+      "name": "/lib/python3.12/site-packages/cryptography-51.0.1.dist-info/METADATA",
       "hashes": [
         {
           "alg": "SHA-1",
-          "content": "fd37f7d8d1deb31b0979705ca1feb17f6f59d996"
+          "content": "d0956f4615aa269af7db502dff9fc4f911e7dd8a"
         },
         {
           "alg": "SHA-256",
-          "content": "047cfc71226409de4318b360aef15c63a2adf609731e3dcf7fe932f14ea042ee"
+          "content": "ded529ae70bd0d96088af3745376f28a814adf41f465b5ec89d482dc112eed00"
         }
       ]
     },
     {
-      "bom-ref": "0f9d5d0b657d910f",
+      "bom-ref": "3fc7ebce4711e4e4",
       "type": "file",
-      "name": "/lib/python3.12/site-packages/cryptography-50.0.2.dist-info/RECORD",
+      "name": "/lib/python3.12/site-packages/cryptography-51.0.1.dist-info/RECORD",
       "hashes": [
         {
           "alg": "SHA-1",
-          "content": "d11019f83628d7d5b03fcc1d8596547a231974a1"
+          "content": "13d3ca0bbd1b4841055dfc1d4e67d50bebc92cb4"
         },
         {
           "alg": "SHA-256",
-          "content": "ef46fb06451c7e649ba435799403b160958db0b673a291b9233b212ad0ebe211"
+          "content": "301675e1ea46f064e69c93de58f8d410c3342b178f02789891221934c13a13a7"
         }
       ]
     },
@@ -3701,32 +3931,32 @@
       ]
     },
     {
-      "bom-ref": "371b117a5dc65006",
+      "bom-ref": "2f2dfa01fa23e9c2",
       "type": "file",
-      "name": "/lib/python3.12/site-packages/fastapi-0.141.0.dist-info/METADATA",
+      "name": "/lib/python3.12/site-packages/fastapi-0.165.2.dist-info/METADATA",
       "hashes": [
         {
           "alg": "SHA-1",
-          "content": "969c0728109518c8f214d39f9c3a4dbab955b6c6"
+          "content": "cfd524fdcba39df5f4b0f1f9a1cfc1e23bc1e44a"
         },
         {
           "alg": "SHA-256",
-          "content": "ff88b0c9856a29f807928128a35de280546952082740cb606313e17dd82fbc84"
+          "content": "fa6b292dc115e9257698d0c422f5b80c7783b824cf7b6c7f27ece5c2f497006b"
         }
       ]
     },
     {
-      "bom-ref": "f545c32cca8085e5",
+      "bom-ref": "748e2207fad3bfe3",
       "type": "file",
-      "name": "/lib/python3.12/site-packages/fastapi-0.141.0.dist-info/RECORD",
+      "name": "/lib/python3.12/site-packages/fastapi-0.165.2.dist-info/RECORD",
       "hashes": [
         {
           "alg": "SHA-1",
-          "content": "2c369d79680c64a3790ec2db7ae6b95ef7be2cbe"
+          "content": "25297d4738a8b8c4acdb99d707e72fb42e49f26e"
         },
         {
           "alg": "SHA-256",
-          "content": "2b2acc1bb5368f884e9e449e445d1841b23160d3f1c09d5a3d619e2dfb4679fe"
+          "content": "a1c29f0409bdbfed65b89fa449d3d6ae07793037d5d974ced0c720459365a17f"
         }
       ]
     },
@@ -3776,32 +4006,32 @@
       ]
     },
     {
-      "bom-ref": "a5d4f5937824278b",
+      "bom-ref": "8e65203f9b019cb5",
       "type": "file",
-      "name": "/lib/python3.12/site-packages/idna-3.20.dist-info/METADATA",
+      "name": "/lib/python3.12/site-packages/idna-3.21.dist-info/METADATA",
       "hashes": [
         {
           "alg": "SHA-1",
-          "content": "87f7ee3eff90651bc93b49565c95ec526a2f9f5f"
+          "content": "cd0965c1ff9b21a0ac133fbc0f92d604865cff3a"
         },
         {
           "alg": "SHA-256",
-          "content": "dbd8c14c1e4ca1e0c9824a6dbc7cbbf78884f38eb52d91148cd3025f671e4b85"
+          "content": "d139d2b2726f277fe22152598eb8ff622e31d723a5afe021308d50e6cbb62647"
         }
       ]
     },
     {
-      "bom-ref": "0fe1668e1a1063ba",
+      "bom-ref": "e6e10a4201e6add6",
       "type": "file",
-      "name": "/lib/python3.12/site-packages/idna-3.20.dist-info/RECORD",
+      "name": "/lib/python3.12/site-packages/idna-3.21.dist-info/RECORD",
       "hashes": [
         {
           "alg": "SHA-1",
-          "content": "2b989c4e1b756774ea6f3fbb5cfde8ac890c1e8b"
+          "content": "be0d08554a3e2eaea09885a35ae18c4e3546205a"
         },
         {
           "alg": "SHA-256",
-          "content": "514ef09a8ad3deb507aac78edc7ceba2a329aab9b5df3b38302f007cf1f4511d"
+          "content": "d36800ab809e040e24a4f24ffc8499d68716ff0a6bc0cc3e866f512674895393"
         }
       ]
     },
@@ -3907,6 +4137,36 @@
         {
           "alg": "SHA-256",
           "content": "81ed9df7fabe79ee13fddf5e2939bd4ebf4bc13dcd4306757f82d3b2a8125417"
+        }
+      ]
+    },
+    {
+      "bom-ref": "1ce454a0fd197ff6",
+      "type": "file",
+      "name": "/lib/python3.12/site-packages/opentelemetry_api-1.46.1.dist-info/METADATA",
+      "hashes": [
+        {
+          "alg": "SHA-1",
+          "content": "1a54100f111bd84cb464d3a7c90b8a047c236a44"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "265253ff457e475c90a949d147bf56ae10d17f96352562c7cfac9bb6a2784bf9"
+        }
+      ]
+    },
+    {
+      "bom-ref": "e4a6c19c01430046",
+      "type": "file",
+      "name": "/lib/python3.12/site-packages/opentelemetry_api-1.46.1.dist-info/RECORD",
+      "hashes": [
+        {
+          "alg": "SHA-1",
+          "content": "51b0f5fde1a146c07d22c07056ac2d7ef7a06977"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "c34b4b91a4dd4812b5e4484e44b897e8008a3e4a38825144a2d84d4b7677cd97"
         }
       ]
     },
@@ -4301,32 +4561,32 @@
       ]
     },
     {
-      "bom-ref": "b4c814381eceea61",
+      "bom-ref": "ff0dab2bad7b9d52",
       "type": "file",
-      "name": "/lib/python3.12/site-packages/uvicorn-0.55.0.dist-info/METADATA",
+      "name": "/lib/python3.12/site-packages/uvicorn-0.56.0.dist-info/METADATA",
       "hashes": [
         {
           "alg": "SHA-1",
-          "content": "e994b86ae327cd399cf24a5c27e966b08b697075"
+          "content": "7f1a0b6289d51b92c4b7cf80e76c897412e24859"
         },
         {
           "alg": "SHA-256",
-          "content": "279504d2833e541c6b986545e254fd32e20b4251a08c470c020b80259143ba14"
+          "content": "ae3c80a0eb7578b5687ccc8557230bb30c8977ec4c23499e2af952a06cb106dd"
         }
       ]
     },
     {
-      "bom-ref": "61cd55a1031ec443",
+      "bom-ref": "05d754a6390ed53e",
       "type": "file",
-      "name": "/lib/python3.12/site-packages/uvicorn-0.55.0.dist-info/RECORD",
+      "name": "/lib/python3.12/site-packages/uvicorn-0.56.0.dist-info/RECORD",
       "hashes": [
         {
           "alg": "SHA-1",
-          "content": "4040820b5b00fd30252ff33e856fd5d033ade8db"
+          "content": "58ba48a68c50a969a0e921bdb0a1e1de8c11f428"
         },
         {
           "alg": "SHA-256",
-          "content": "bc3ec43e1c44b267ba585bc2f6b13fa6a2934a700e26f7c82295f051345f4718"
+          "content": "766e0650ecd16f651ab8fa88b78c5cc1fea204ac67e39234b009a3cf2064a7d0"
         }
       ]
     },
@@ -4380,7 +4640,7 @@
     {
       "ref": "pkg:pypi/anyio@4.16.0?package-id=ec6c454cd67aedae",
       "dependsOn": [
-        "pkg:pypi/idna@3.20?package-id=9243d7f8efba4a1e",
+        "pkg:pypi/idna@3.21?package-id=a2b35c8944f804f3",
         "pkg:pypi/typing-extensions@4.16.0?package-id=f312cb7f2c2bed84"
       ]
     },
@@ -4398,7 +4658,7 @@
       ]
     },
     {
-      "ref": "pkg:pypi/cryptography@50.0.2?package-id=14e58eada3b65641",
+      "ref": "pkg:pypi/cryptography@51.0.1?package-id=2a34efc30b0f57d1",
       "dependsOn": [
         "pkg:pypi/cffi@2.1.1?package-id=aad32e9b14ae8fe7",
         "pkg:pypi/typing-extensions@4.16.0?package-id=f312cb7f2c2bed84"
@@ -4411,21 +4671,29 @@
       ]
     },
     {
-      "ref": "pkg:pypi/fastapi@0.141.0?package-id=15a46bee395ca9c0",
+      "ref": "pkg:pypi/fastapi@0.165.2?package-id=2eac3fe8c0b73c0b",
       "dependsOn": [
         "pkg:pypi/annotated-doc@0.0.7?package-id=7e16160683c7c60c",
+        "pkg:pypi/anyio@4.16.0?package-id=ec6c454cd67aedae",
+        "pkg:pypi/opentelemetry-api@1.46.1?package-id=fbd095c54148c997",
         "pkg:pypi/pydantic@2.14.4?package-id=1a3ae001557622ab",
         "pkg:pypi/starlette@1.10.0?package-id=ac1167ebc5b827db",
         "pkg:pypi/typing-extensions@4.16.0?package-id=f312cb7f2c2bed84",
         "pkg:pypi/typing-inspection@0.4.5?package-id=11996c8dbb741334",
-        "pkg:pypi/uvicorn@0.55.0?package-id=ea9e2f66fe6adb8c"
+        "pkg:pypi/uvicorn@0.56.0?package-id=d50e514e6d2fa835"
       ]
     },
     {
       "ref": "pkg:pypi/jwcrypto@1.0%2Brhlw.1?package-id=17d9c7ee5ad78426",
       "dependsOn": [
-        "pkg:pypi/cryptography@50.0.2?package-id=14e58eada3b65641",
+        "pkg:pypi/cryptography@51.0.1?package-id=2a34efc30b0f57d1",
         "pkg:pypi/deprecated@3.0.1?package-id=d60050cfaeab80dc"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/opentelemetry-api@1.46.1?package-id=fbd095c54148c997",
+      "dependsOn": [
+        "pkg:pypi/typing-extensions@4.16.0?package-id=f312cb7f2c2bed84"
       ]
     },
     {
@@ -4447,6 +4715,7 @@
       "ref": "pkg:pypi/starlette@1.10.0?package-id=ac1167ebc5b827db",
       "dependsOn": [
         "pkg:pypi/anyio@4.16.0?package-id=ec6c454cd67aedae",
+        "pkg:pypi/opentelemetry-api@1.46.1?package-id=fbd095c54148c997",
         "pkg:pypi/typing-extensions@4.16.0?package-id=f312cb7f2c2bed84"
       ]
     },
@@ -4457,7 +4726,7 @@
       ]
     },
     {
-      "ref": "pkg:pypi/uvicorn@0.55.0?package-id=ea9e2f66fe6adb8c",
+      "ref": "pkg:pypi/uvicorn@0.56.0?package-id=d50e514e6d2fa835",
       "dependsOn": [
         "pkg:pypi/click@8.5.1?package-id=11851ab0ed47542c",
         "pkg:pypi/h11@0.16.0?package-id=7fabe4797b6660db"
